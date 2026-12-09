@@ -41,6 +41,7 @@ const tools = [
 ["Code Beautify","Developer Tools","কোড ও ডেটা format/beautify করুন।","https://codebeautify.org/"],
 ["JSON Formatter","Developer Tools","JSON format ও validate করুন।","https://jsonformatter.org/"],
 ["ExplainShell","Developer Tools","Linux shell command-এর অংশগুলো ব্যাখ্যা করে।","https://explainshell.com/"],
+["SimilarSites","Productivity","একটি ওয়েবসাইটের মতো আরও সাইট খুঁজে পেতে সাহায্য করে।","https://www.similarsites.com/"],
 ["Raindrop.io","Productivity","Bookmarks সংগ্রহ ও সংগঠিত করুন।","https://raindrop.io/"],
 ["Downdetector","Productivity","অনলাইন service outage report দেখুন।","https://downdetector.com/"],
 ["TinEye","Productivity","Reverse image search দিয়ে ছবির অনলাইন উপস্থিতি খুঁজুন।","https://tineye.com/"],

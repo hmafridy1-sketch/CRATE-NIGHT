@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://crate-night.pages.dev/sitemap.xml

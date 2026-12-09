@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="CRATE NIGHT — একটি আধুনিক business workspace এবং curated free online tools directory।">
+  <meta name="robots" content="index,follow">
+  <title>CRATE NIGHT — Business, organised.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CRATE NIGHT home"><span class="brand-icon">C</span><span>CRATE <b>NIGHT</b></span></a>
+    <nav class="nav" aria-label="প্রধান নেভিগেশন">
+      <a href="#platform">Platform</a><a href="#tools">Free Tools</a><a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="#tools">Explore tools <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero" id="platform">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> BUSINESS WORKSPACE · DIGITAL TOOLKIT</div>
+        <h1>Business, <span>organised.</span><br>Ideas, in motion.</h1>
+        <p>CRATE NIGHT is building a focused digital workspace for growing businesses — with practical workflows and a curated collection of useful online tools.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#tools">Explore the free tools <span>↗</span></a><a class="button button-outline" href="#about">Discover CRATE NIGHT</a></div>
+        <div class="hero-proof"><span>✦ Black & gold workspace</span><span>✦ Curated digital resources</span><span>✦ Mobile-first experience</span></div>
+      </div>
+      <div class="hero-art" aria-label="CRATE NIGHT workspace preview">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="dashboard-card">
+          <div class="dash-head"><div class="mini-brand"><span class="brand-icon small">C</span><span>CRATE NIGHT</span></div><span class="live-dot">● CONCEPT</span></div>
+          <div class="dash-label">YOUR BUSINESS, IN FOCUS</div>
+          <div class="dash-title">One clear place<br>to move forward.</div>
+          <div class="dash-metrics"><div><small>WORKFLOWS</small><strong>Organised</strong><span>Structured processes</span></div><div><small>RESOURCES</small><strong>Curated</strong><span>Useful tools in one place</span></div></div>
+          <div class="dash-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="dash-foot"><span>DESIGNED FOR MOMENTUM</span><b>CRATE NIGHT</b></div>
+        </div>
+        <div class="float-chip"><span>✦</span> A smarter way to work</div>
+      </div>
+    </section>
+
+    <section class="section feature-section">
+      <div class="section-heading"><div class="eyebrow">THE PLATFORM VISION</div><h2>Everything connected.<br><span>Work made clearer.</span></h2><p>CRATE NIGHT is being developed as a modular business operating workspace. These are planned platform areas, not claims that every module is live today.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-symbol">◈</span><h3>Business dashboard</h3><p>A central overview for day-to-day business activity and key updates.</p><span class="status">PLANNED MODULE</span></article>
+        <article class="feature"><span class="feature-symbol">▤</span><h3>Applications & customers</h3><p>Structured customer records, submissions and application workflows.</p><span class="status">PLANNED MODULE</span></article>
+        <article class="feature"><span class="feature-symbol">✓</span><h3>Documents & approvals</h3><p>Organised documents, review steps and permission-aware approvals.</p><span class="status">PLANNED MODULE</span></article>
+        <article class="feature"><span class="feature-symbol">✧</span><h3>AI assistant</h3><p>An AI-ready foundation for helpful business workflows with human review.</p><span class="status">PLANNED MODULE</span></article>
+      </div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading tools-heading"><div class="eyebrow">THE DIGITAL TOOLKIT</div><h2>Useful tools. <span>One directory.</span></h2><p>৫০টি অনলাইন রিসোর্স — গবেষণা, ডিজাইন, ডেভেলপমেন্ট, প্রোডাক্টিভিটি এবং আরও অনেক কিছুর জন্য।</p></div>
+      <div class="tool-controls">
+        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="toolSearch" type="search" placeholder="টুল খুঁজুন… যেমন PDF, image, research" autocomplete="off"><kbd>/</kbd></label>
+        <div class="category-row" id="categoryFilters" aria-label="ক্যাটাগরি ফিল্টার"></div>
+        <div class="result-line"><span id="resultCount" aria-live="polite">৫০টি টুল</span><span>বাহ্যিক ওয়েবসাইট · নতুন ট্যাবে খুলবে</span></div>
+      </div>
+      <div class="tool-grid" id="toolGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>কোনো টুল পাওয়া যায়নি</h3><p>অন্য শব্দ দিয়ে খুঁজে দেখুন।</p></div>
+      <p class="directory-note">নোট: এই ডিরেক্টরির ওয়েবসাইটগুলো তৃতীয় পক্ষের সেবা। তাদের ফিচার, মূল্য, অ্যাকাউন্টের শর্ত এবং প্রাপ্যতা পরিবর্তিত হতে পারে। কোনো সাইটে ব্যক্তিগত বা সংবেদনশীল তথ্য দেওয়ার আগে তার নিরাপত্তা ও গোপনীয়তা নীতি যাচাই করুন। “Free” মানেই সব ফিচার বিনামূল্যে নয়।</p>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-card"><div><div class="eyebrow">ABOUT CRATE NIGHT</div><h2>Build with clarity.<br><span>Grow with purpose.</span></h2></div><div><p>CRATE NIGHT-এর লক্ষ্য হলো ব্যবসার প্রয়োজনীয় কাজ, তথ্য এবং ডিজিটাল টুলকে একটি পরিষ্কার অভিজ্ঞতায় আনা। এই সাইটটি বর্তমানে Static Public Version — এখানে কোনো account registration, customer data storage বা live admin backend সক্রিয় নেই।</p><a class="text-link" href="#home">Back to top ↑</a></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-icon small">C</span><span>CRATE <b>NIGHT</b></span></a><span>© <span id="year"></span> CRATE NIGHT. Built for clarity.</span><a href="#tools">Free Tools Directory ↑</a></footer>
+</body>
+</html>

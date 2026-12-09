@@ -5,10 +5,10 @@ This is an independent static public site. It does not replace or modify the Fir
 ## Cloudflare Pages setup
 - Repository: `hmafridy1-sketch/CRATE-NIGHT`
 - Branch: `cloudflare-pages-static`
-- Root directory: `cloudflare-static`
+- Root directory: leave blank
 - Framework preset: None
 - Build command: leave blank
-- Build output directory: `.` (the root directory itself)
+- Build output directory: `cloudflare-static`
 - Production URL after successful setup: `https://crate-night.pages.dev` (if that project name is available)
 
 ## Features
